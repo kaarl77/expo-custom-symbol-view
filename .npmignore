@@ -1,10 +1,13 @@
 __tests__/
 __mocks__/
 .github/
+.idea/
+.claude/
 *.test.ts
 *.test.tsx
 tsconfig.json
 plugin/tsconfig.json
+plugin/tsconfig.tsbuildinfo
 plugin/src/
 .eslintrc*
 .babelrc
