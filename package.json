@@ -1,0 +1,45 @@
+{
+  "name": "expo-custom-symbol-view",
+  "version": "1.0.0",
+  "description": "An Expo module for rendering custom SF Symbols from SVG files on iOS",
+  "main": "src/index.ts",
+  "types": "build/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "expo-module build",
+    "build:plugin": "expo-module build plugin",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepare": "expo-module prepare",
+    "prepublishOnly": "expo-module prepublishOnly",
+    "expo-module": "expo-module"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "sf-symbols",
+    "custom-symbols",
+    "ios"
+  ],
+  "author": "kaarl77",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaarl77/expo-custom-symbol-view.git"
+  },
+  "homepage": "https://github.com/kaarl77/expo-custom-symbol-view#readme",
+  "bugs": {
+    "url": "https://github.com/kaarl77/expo-custom-symbol-view/issues"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "expo-module-scripts": "^4.0.0",
+    "expo-modules-core": "^2.0.0"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

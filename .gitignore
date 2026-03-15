@@ -1,0 +1,7 @@
+node_modules/
+build/
+# Plugin build must be committed (consumers need it)
+!plugin/build/
+.DS_Store
+.idea/
+.claude/
